@@ -196,13 +196,16 @@
       "sort_key": "2023-090"
     },
     {
-      "section": "work-in-progress",
-      "title": "Long-Run Effects of Technological Change: The Impact of Automation and Robots on Intergenerational Mobility",
+      "section": "journal-articles",
+      "title": "Long-run effects of technological change: the impact of automation on intergenerational mobility",
       "authors": "Fredrik Heyman and Martin Olsson",
-      "venue": "The Economic Journal",
+      "venue": "The Economic Journal, 2026, ueag093 (published online)",
       "year": 2026,
-      "status": "Conditional Accept",
       "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1093/ej/ueag093"
+        },
         {
           "label": "Link",
           "url": "https://www.ifn.se/en/publications/working-papers/2022/1451/"
